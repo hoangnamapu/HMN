@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hoá Đơn Bán Hàng</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Hoá Đơn Bán Hàng</h1>
+  <p><strong>NPP HOÀNG MẠNH NAM:</strong> 116 Trần Quang Khải, Thọ Quang, Sơn Trà, Đà Nẵng</p>
+  <p><strong>SDT:</strong> +84 983 921 792</p>
+
+  <div id="customerRow" class="customer-row">
+    <div class="left-fields">
+      <label>MKH:
+        <input type="text" id="makh" list="makh-datalist" placeholder="Nhập mã KH hoặc chọn..." />
+      </label>
+      <datalist id="makh-datalist"></datalist>
+  
+      <label>Địa chỉ:
+        <input type="text" id="diachi" list="diachi-datalist" placeholder="Nhập địa chỉ hoặc chọn..." />
+      </label>
+      <datalist id="diachi-datalist"></datalist>
+  
+      <label>Ngày: 
+        <input type="text" id="ngay" placeholder="dd/mm/yyyy" />
+      </label>
+    </div>
+  
+    <div class="right-field">
+      <label>Đơn hàng số: <input type="text" id="invoicenumber" /></label>
+      <label for="car-select">Chọn xe giao hàng:</label>
+      <select id="car-select" name="car">
+        <option value="">-- Chọn xe --</option>
+        <option value="xe1">Xe 1</option>
+        <option value="xe2">Xe 2</option>
+        <option value="xe3">Xe 3</option>
+        <option value="xe4">Xe 4</option>
+        <option value="xe5">Xe 5</option>
+        <option value="xe6">Xe 6</option>
+      </select>
+    </div>
+  </div>
+  
+
+  <table id="invoiceTable">
+    <thead>
+      <tr>
+        <th>MÃ SẢN PHẨM</th>
+        <th>MẶT HÀNG</th>
+        <th>ĐVT</th>
+        <th>SL</th>
+        <th>ĐƠN GIÁ</th>
+        <th>THÀNH TIỀN</th>
+      </tr>
+    </thead>
+    <tbody id="invoiceBody">
+    </tbody>
+  </table>
+
+  <div class="button-row">
+    <button onclick="add_row()">➕ Thêm dòng</button>
+    <button onclick="delete_row()">❌ Xoá dòng</button>
+  </div>
+
+  <h3>TỔNG CỘNG: <span id="total">0</span> đ</h3>
+
+  <div style="max-width: 500px; margin-top: 10px;">
+    <textarea rows="4" id="driverNote" placeholder="Ghi chú cho tài xế"></textarea>
+    <div style="margin-top: 10px;">
+      <button onclick="previewOrder()">Tạo Hóa Đơn</button>
+      <button onclick="clearInvoice()">Dọn Dẹp</button>
+    </div>
+  </div>
+
+  <!-- 📦 Đơn hàng xem trước -->
+  <div id="previewModal" style="display: none; border: 1px solid #000; padding: 20px; margin-top: 20px; background-color: #f9f9f9;">
+    <h2>📋 Hoá Đơn Bán Hàng</h2>
+    <h4>NPP HOÀNG MẠNH NAM: 116 Trần Quang Khải, Thọ Quang, Sơn Trà, Đà Nẵng (+84 983 921 792)</h4>
+    <p><strong>Mã KH:</strong> <span id="previewMakh"></span></p>
+    <p><strong>Địa chỉ:</strong> <span id="previewDiachi"></span></p>
+    <p><strong>Ngày:</strong> <span id="previewNgay"></span></p>
+    <p><strong>Đơn hàng số:</strong> <span id="previewInvoicenumber"></span></p>
+    <p><strong>Xe giao hàng:</strong> <span id="previewCar"></span></p>
+
+    <table border="1" style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+      <thead>
+        <tr>
+          <th>Mã SP</th>
+          <th>Tên Hàng</th>
+          <th>ĐVT</th>
+          <th>SL</th>
+          <th>Đơn Giá</th>
+          <th>Thành Tiền</th>
+        </tr>
+      </thead>
+      <tbody id="previewTableBody"></tbody>
+    </table>
+
+    <p style="text-align: right;"><strong>Tổng cộng:</strong> <span id="previewTotal"></span> đ</p>
+
+    <div id="qrContainer">
+      <div class="qr-label">QR Chuyển Khoản</div>
+      <img id="qrImage" alt="QR VietQR" />
+    </div>
+    
+
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 20px;">
+      <div id="qrContainer">
+        <img id="qrImage"/>
+      </div>
+      <div>
+        <button onclick="closePreview()">Đóng</button>
+      </div>
+    </div>
+    
+  </div>
+
+
+  <script>
+    window.product_list = [];
+    fetch('products.json')
+      .then(res => res.json())
+      .then(data => {
+        window.product_list = data;
+      })
+      .catch(error => {
+        console.error("❌ Error loading JSON1:", error);
+      });
+  </script>
+  <script>
+    window.customer_list = [];
+    fetch('khachhang.json')
+      .then(res => res.json())
+      .then(data => {
+        window.customer_list = data;
+        customer_info();
+        initialize_app();
+      })
+      .catch(error => {
+        console.error("❌ Error loading JSON2:", error);
+      });
+  </script>
+  
+  <script src="app2.js"></script>
+  <div id="modalOverlay"></div>
+
+</body>
+</html>

@@ -1,0 +1,477 @@
+[
+  {
+    "MaSP":"BUD-CHAI",
+    "TenHang":"Bia chai Budweiser Ret 330ml*24",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"BUD-CORONA-250",
+    "TenHang":"Bia Bud Corona 250ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-CORONA-300",
+    "TenHang":"Bia Bud Corona 300ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-HOE-1C",
+    "TenHang":"Bia Hoegarden White 24 chai * 330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-HOE-KEG",
+    "TenHang":"Bia Hoegaarden Keg 19.5L",
+    "DVT":"Boog"
+  },
+  {
+    "MaSP":"BUD-HOE-LON",
+    "TenHang":"Hoegarden Lon",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-HOE-ROSE",
+    "TenHang":"Bud chai Hoegarden Rosee 248ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-KEG",
+    "TenHang":"Bia Budwweiser Keg 19.5L",
+    "DVT":"Boog"
+  },
+  {
+    "MaSP":"BUD-LON-250",
+    "TenHang":"Bia lon Budweirser 250ml*15",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-LON-250-28L",
+    "TenHang":"Bia lon Budweirser 250ml x 28Lon",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-LON-28L",
+    "TenHang":"Bia lon Budweirser cao 330ml x 28 Lon",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-LON-500",
+    "TenHang":"Bia lon Budweirser 500ml*12",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"BUD-LON-CAO",
+    "TenHang":"Bia lon Budweirser cao 330ml*24",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-1664-CHAI",
+    "TenHang":"Bia huda chai 1664 thu hồi vỏ",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-1664-KEG",
+    "TenHang":"Bia 1664 Blanc keg 20L ",
+    "DVT":"Boog"
+  },
+  {
+    "MaSP":"HD-1664-LON",
+    "TenHang":"Bia 1664 lon 24*330",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-BAC",
+    "TenHang":"Bia huda chai bạc",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-C450",
+    "TenHang":"Bia Huda chai 450ml",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-CB-CHAI",
+    "TenHang":"Bia Carlsberg chai 325 ml",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-CB-KEG",
+    "TenHang":"Bia Carlsberg keg 20L",
+    "DVT":"Boog"
+  },
+  {
+    "MaSP":"HD-CB-LON",
+    "TenHang":"Bia Carlsberg lon 24-330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-CB-LON-12",
+    "TenHang":"Bia Carlsberg lon 12-330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-GC",
+    "TenHang":"Bia Huda Gold chai",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-GL",
+    "TenHang":"Bia huda Gold lon 24",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-ICE-CHAI",
+    "TenHang":"Bia huda ICE TWIST chai 24-330ml",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-ICE-LON",
+    "TenHang":"Bia huda ICE TWIST lon 24-330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-KEG",
+    "TenHang":"Bia Huda keg 20L",
+    "DVT":"Boog"
+  },
+  {
+    "MaSP":"HD-LON",
+    "TenHang":"Bia Huda lon 24 - 330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-MXOI-24L",
+    "TenHang":"Someby - Nước táo lên men Vị Mân Xôi 24 lon",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-MXOI-LON",
+    "TenHang":"Nước táo lên men vị mân xôi somersby lon 12*330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-TAO-24L",
+    "TenHang":"Someby - Nước táo lên men 24 lon",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-TAO-LON",
+    "TenHang":"Nước táo lên men Somersby lon 12*330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-TB-ICE",
+    "TenHang":"Bia Tubo ice chai",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-TB-ICE-LON",
+    "TenHang":"Bia Tubo ICE lon 24x330",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HD-TB-XANH",
+    "TenHang":"Bia Tubo xanh chai",
+    "DVT":"Két"
+  },
+  {
+    "MaSP":"HD-TBX-LON",
+    "TenHang":"Bia Tubo xanh lon",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HV-DL-BK",
+    "TenHang":"Đình làng ba kích",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-DL-CH",
+    "TenHang":"Đình làng chuối hột",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-DL-MO",
+    "TenHang":"Đình làng mơ 500ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-DL-TM",
+    "TenHang":"Đình làng táo mèo",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-DL-TM-300",
+    "TenHang":"Đình làng táo mèo 300ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-MEN-300",
+    "TenHang":"Men 29.5% - 300ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-MEN-500",
+    "TenHang":"Men 29.5% - 500ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-MEN-HDON",
+    "TenHang":"Rượu Men hộp đơn",
+    "DVT":"Hộp"
+  },
+  {
+    "MaSP":"HV-MEN-SAM- 300",
+    "TenHang":"Men sâm 300ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-MEN-SAM-500",
+    "TenHang":"Men Sâm 500ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-OR-350",
+    "TenHang":"Nước khoáng Oris 350 ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HV-OR-500",
+    "TenHang":"Nước khoáng Oris 500ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HV-OR-CLEO",
+    "TenHang":"Nước chanh leo Oris",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HV-ORKIEM-500",
+    "TenHang":"Nước khoáng Oris Kiềm 500ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"HV-SD-BK-400",
+    "TenHang":"Rượu Sân đình Ba kích chai 400ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-BK-BINH-20L",
+    "TenHang":"Rượu Sân đình Ba kích  bình 20L",
+    "DVT":"Bình"
+  },
+  {
+    "MaSP":"HV-SD-CH-400",
+    "TenHang":"Rượu Sân đình chuối hột chai 400ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-CH-BINH-20L",
+    "TenHang":"Rượu Sân đình chuối hột  bình 20L",
+    "DVT":"Bình"
+  },
+  {
+    "MaSP":"HV-SD-CH-CAN",
+    "TenHang":"Rượu Sân đình chuối hột can 2 L",
+    "DVT":"Can"
+  },
+  {
+    "MaSP":"HV-SD-CH-HOP",
+    "TenHang":"Sân đình Chuối 29.5% - Hộp đơn",
+    "DVT":"Hộp"
+  },
+  {
+    "MaSP":"HV-SD-HOP",
+    "TenHang":"Sân đình táo mèo 29.5% - Hộp đơn",
+    "DVT":"Hộp"
+  },
+  {
+    "MaSP":"HV-SD-ML-BINH-20L",
+    "TenHang":"Rượu Sân đình Men lá bình 20L",
+    "DVT":"Bình"
+  },
+  {
+    "MaSP":"HV-SD-MO-400",
+    "TenHang":"Sân đình mơ 400ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-MO-BINH-20L",
+    "TenHang":"Rượu Sân đình Mơ bình 20L",
+    "DVT":"Bình"
+  },
+  {
+    "MaSP":"HV-SD-NCAI-400",
+    "TenHang":"Rượu Sân đình Nếp cái chai 400ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-NCAI-BINH",
+    "TenHang":"Rượu Sân đình nếp cái  bình 18L",
+    "DVT":"Bình"
+  },
+  {
+    "MaSP":"HV-SD-NGO",
+    "TenHang":"Sân đình ngô 400ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-SILVER-400",
+    "TenHang":"Rượu Sân đình trắng chai 400ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-SILVER-C2L",
+    "TenHang":"Sân đình Silver can 2 lít",
+    "DVT":"Can"
+  },
+  {
+    "MaSP":"HV-SD-TM-250",
+    "TenHang":"Rượu Sân đình táo mèo chai 250ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-TM-35",
+    "TenHang":"Rượu Sân đình táo mèo chai 400m - 35 %",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-TM-400",
+    "TenHang":"Rượu Sân đình táo mèo chai 400ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SD-TM-BINH-20L",
+    "TenHang":"Rượu Sân đình táo mèo bình 20L",
+    "DVT":"Bình"
+  },
+  {
+    "MaSP":"HV-SOI-333",
+    "TenHang":"Rượu Vokd Sói 333ml-33%",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SOI-555",
+    "TenHang":"Rượu Vodka Sói 555ml 27%",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-30",
+    "TenHang":"Rượu Sheriff 30% - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-30-HOP",
+    "TenHang":"Rượu Sheriff 30% hộp bạc - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-30-STAR",
+    "TenHang":"Sheriff Silver Star 565 ml 30%",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-40",
+    "TenHang":"Rượu Vodka Men Sheriff 40% - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-50",
+    "TenHang":"Rượu Vodka men Sheriff 50% - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-GOLD-30",
+    "TenHang":"Rượu Vodka men Sheriff gold 30% - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-GOLD-30-HOP",
+    "TenHang":"Rượu Sheriff Gold 30% hộp vàng - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-GOLD-50",
+    "TenHang":"Rượu Vodka men Sheriff Gold 50% - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-GSTAR-30",
+    "TenHang":"Rượu Vodka men Sheriff gold Star 30% - 565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SR-SAM-30",
+    "TenHang":"Sheriff Sâm 30%-565 ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SUNG-555",
+    "TenHang":"Rượu Sung chai 555ml",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-SUNG-HOP2C",
+    "TenHang":"Rượu Sung hộp 2 chai",
+    "DVT":"Hộp"
+  },
+  {
+    "MaSP":"HV-ZEN-DAO",
+    "TenHang":"Men Genzchil rượu Đào 375ml 15% ",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-ZEN-DAU",
+    "TenHang":"Men Genzchil rượu Dâu 375ml 15% ",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-ZEN-HOP",
+    "TenHang":"Rượu Genzchill hộp xách 3 chai",
+    "DVT":"Hộp"
+  },
+  {
+    "MaSP":"HV-ZEN-MAN",
+    "TenHang":"Men Genzchil rượu Mận 375ml 15% ",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-ZEN-MO",
+    "TenHang":"Men Genzchil rượu Mơ 375ml 15% ",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"HV-ZEN-SIM",
+    "TenHang":"Men Genzchil rượu Sim 375ml 15% ",
+    "DVT":"Chai"
+  },
+  {
+    "MaSP":"NTL-DAU-L320",
+    "TenHang":"Nước tăng lựcWarrior dâu lon 320ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"NTL-DAU-PET330",
+    "TenHang":"Nước tăng lực Warrior dâu chai Pet 330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"NTL-KEM-L250",
+    "TenHang":"Nước tăng lực Red Bull Kẽm 250ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"NTL-NHO-L320",
+    "TenHang":"Nước tăng lực Warrior nho lon 320ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"NTL-NHO-PET330",
+    "TenHang":"Nước tăng lực Warrior nho chai Pet 330ml",
+    "DVT":"Thùng"
+  },
+  {
+    "MaSP":"NTL-RBVN-L250",
+    "TenHang":"Nước tăng lực Red Bull 250ml",
+    "DVT":"Thùng"
+  }
+]

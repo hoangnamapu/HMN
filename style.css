@@ -1,0 +1,278 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.customer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; /* Optional for responsiveness */
+  margin-bottom: 10px;
+}
+
+.customer-row label,
+.right-field label {
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.left-fields {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.right-field {
+  display: flex;
+  align-items: center;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+  background-color: #ffffff;   /* white background */
+  color: #000000;              /* black text */
+  border: 2px solid #888;      /* gray border */
+  border-radius: 4px;          /* rounded corners */
+}
+
+
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  table-layout: fixed; /* This helps control column widths */
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  word-wrap: break-word; /* Allow text to wrap if needed */
+  overflow-wrap: break-word; /* Modern browsers */
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+/* Specific column width adjustments for better content visibility */
+table th:nth-child(1), /* MÃ SẢN PHẨM */
+table td:nth-child(1) {
+  width: 12%;
+  min-width: 80px;
+  max-width: 120px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+table th:nth-child(2), /* MẶT HÀNG */
+table td:nth-child(2) {
+  width: 36%;
+  min-width: 200px;
+  text-align: left;
+}
+
+table th:nth-child(3), /* ĐVT */
+table td:nth-child(3) {
+  width: 6%;
+  min-width: 45px;
+}
+
+table th:nth-child(4), /* SL */
+table td:nth-child(4) {
+  width: 6%;
+  min-width: 45px;
+}
+
+table th:nth-child(5), /* ĐƠN GIÁ */
+table td:nth-child(5) {
+  width: 15%;
+  min-width: 120px;
+  text-align: right;
+}
+
+table th:nth-child(6), /* THÀNH TIỀN */
+table td:nth-child(6) {
+  width: 15%;
+  min-width: 120px;
+  text-align: right;
+}
+
+/* Delete button column */
+table th:nth-child(7),
+table td:nth-child(7) {
+  width: auto;
+  min-width: 60px;
+}
+
+/* Enhanced input styling within table */
+table input {
+  width: 100%;
+  margin: 0;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 13px;
+}
+
+/* Special styling for product code and name inputs to ensure full visibility */
+table td:nth-child(1) input, /* Mã sản phẩm */
+table td:nth-child(2) input { /* Mặt hàng */
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: visible;
+  text-overflow: clip;
+  min-width: 0; /* Allow shrinking if needed */
+}
+
+/* Focus state for better user experience */
+table input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+textarea {
+  width: 100%;
+  font-size: 1rem;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+button {
+  padding: 8px 16px;
+  margin-right: 8px;
+}
+
+/* Delete button styling */
+table button {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between; 
+  margin-top: 10px;
+}
+
+table button:hover {
+  background-color: #d32f2f;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  table {
+    font-size: 12px;
+  }
+  
+  table th:nth-child(1), 
+  table td:nth-child(1) {
+    min-width: 120px;
+  }
+  
+  table th:nth-child(2), 
+  table td:nth-child(2) {
+    min-width: 150px;
+  }
+}
+
+
+/* Dark background overlay behind the modal */
+#modalOverlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 998;
+}
+
+/* Centered popup/modal window */
+#previewModal {
+  display: none;
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+  background-color: #fff;
+  border: 2px solid #000;
+  border-radius: 8px;
+  padding: 30px;                 /* Increased padding */
+  max-width: 1200px;             /* Changed from 800px to 1200px */
+  width: 95%;                    /* Slightly larger width */
+  max-height: 95vh;              /* Slightly taller if needed */
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  font-size: 16px;               /* Optional: make text slightly bigger */
+}
+
+/* Close button inside modal */
+#previewModal button {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+#previewModal button:hover {
+  background-color: #1976D2;
+}
+
+/* Table inside modal */
+#previewModal table {
+  margin-top: 10px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#previewModal th, #previewModal td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+
+
+/* QR box styles */
+#qrContainer {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+  text-align: center;
+}
+
+#qrContainer .qr-label {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#qrContainer img#qrImage {
+  width: 180px;
+  height: auto;
+  display: block;
+}
